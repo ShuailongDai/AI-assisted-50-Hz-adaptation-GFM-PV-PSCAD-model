@@ -1,0 +1,277 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [5 0 R 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2764 >>
+stream
+BT /F2 20 Tf 1 0 0 1 42 746 Tm (Grid-forming PV switching model) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 714 Tm (50 Hz conversion and validation report | 6 December 2026) Tj ET
+BT /F2 15 Tf 1 0 0 1 42 691 Tm (Validation outcome) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 664 Tm (The 50 Hz project passed the static configuration checks. PSCAD 5.1 could not start because) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 648 Tm (Windows reported a system DLL relocation error. The automation interface also failed to) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 632 Tm (launch PSCAD. Compilation and EMT simulation remain unverified.) Tj ET
+BT /F2 15 Tf 1 0 0 1 42 609 Tm (Static checks) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 582 Tm (Frequency bases. Both nominal frequency constants are 50 Hz. PLL feedforward changed from) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 566 Tm (120 pi to 100 pi rad/s, and the normalisation denominator changed from 2 pi x 60 to 2 pi x) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 550 Tm (50. The calculated nominal period is 20 ms.) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 527 Tm (Structure and references. All 46,445 XML elements matched the expected conversion after) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 511 Tm (accounting for the recorded field edits and the project namespace change. All project-local) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 495 Tm (component type references resolved to their definitions. A byte-by-byte check confirmed the) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 479 Tm (integrity of the original file.) Tj ET
+BT /F2 15 Tf 1 0 0 1 42 456 Tm (Conversion basis) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 429 Tm (The network, meters and both sets of control modules use the revised frequency bases. The) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 413 Tm (gain on the load-frequency measurement was adjusted while retaining its 0.05 s time) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 397 Tm (constant. Both frequency plots were shifted down by 10 Hz.) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 374 Tm (All 14 trans_filt blocks use Band=1, the low-pass setting in the PSCAD master library. Their) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 358 Tm (bandwidth remains 120 Hz. Simulation settings are 10 s duration, a 5 microsecond time step) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 342 Tm (and a 250 microsecond output interval.) Tj ET
+BT /F2 15 Tf 1 0 0 1 42 319 Tm (Outstanding waveform checks) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 292 Tm (Run both projects under matching conditions. Measure the AC voltage period and compare) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 276 Tm (steady-state active and reactive power, DC voltage and recovery after disturbances. No) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 260 Tm (waveform measurements are available from this conversion.) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 237 Tm (Source: Generic_GFM_switching.pscx) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 216 Tm (Converted project: Generic_GFM_switching_50Hz.pscx) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4732 >>
+stream
+BT /F2 20 Tf 1 0 0 1 42 746 Tm (Modification register) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 714 Tm (Entries 1 to 18 of 35) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 691 Tm (IDs identify component instances, the owning definitions for default values, or graph) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 675 Tm (settings for axis limits. The project name and its internal reference prefix also gained the) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 659 Tm (suffix _50Hz.) Tj ET
+BT /F2 9 Tf 1 0 0 1 42 636 Tm (Component or definition / ID) Tj ET
+BT /F2 9 Tf 1 0 0 1 270 636 Tm (Field) Tj ET
+BT /F2 9 Tf 1 0 0 1 355 636 Tm (Original) Tj ET
+BT /F2 9 Tf 1 0 0 1 432 636 Tm (50 Hz project) Tj ET
+0.83 G 42 631 m 567 631 l S
+BT /F1 9 Tf 1 0 0 1 42 616 Tm (Settings / 1997681047) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 616 Tm (ymin) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 616 Tm (58.25) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 616 Tm (48.25) Tj ET
+0.83 G 42 611 m 567 611 l S
+BT /F1 9 Tf 1 0 0 1 42 596 Tm (Settings / 1997681047) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 596 Tm (ymax) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 596 Tm (60.75) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 596 Tm (50.75) Tj ET
+0.83 G 42 591 m 567 591 l S
+BT /F1 9 Tf 1 0 0 1 42 576 Tm (Settings / 2125952578) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 576 Tm (ymin) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 576 Tm (58.0) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 576 Tm (48.0) Tj ET
+0.83 G 42 571 m 567 571 l S
+BT /F1 9 Tf 1 0 0 1 42 556 Tm (Settings / 2125952578) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 556 Tm (ymax) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 556 Tm (62.0) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 556 Tm (52.0) Tj ET
+0.83 G 42 551 m 567 551 l S
+BT /F1 9 Tf 1 0 0 1 42 536 Tm (const / 1010559177) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 536 Tm (Value) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 536 Tm (120) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 536 Tm (100) Tj ET
+0.83 G 42 531 m 567 531 l S
+BT /F1 9 Tf 1 0 0 1 42 516 Tm (gain / 558765766) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 516 Tm (G) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 516 Tm (60.0) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 516 Tm (50.0) Tj ET
+0.83 G 42 511 m 567 511 l S
+BT /F1 9 Tf 1 0 0 1 42 496 Tm (multimeter / 5504609) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 496 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 496 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 496 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 491 m 567 491 l S
+BT /F1 9 Tf 1 0 0 1 42 476 Tm (multimeter / 1304114900) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 476 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 476 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 476 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 471 m 567 471 l S
+BT /F1 9 Tf 1 0 0 1 42 456 Tm (multimeter / 1810697933) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 456 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 456 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 456 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 451 m 567 451 l S
+BT /F1 9 Tf 1 0 0 1 42 436 Tm (fixed_load / 517717230) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 436 Tm (FR) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 436 Tm (60 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 436 Tm (50 [Hz]) Tj ET
+0.83 G 42 431 m 567 431 l S
+BT /F1 9 Tf 1 0 0 1 42 416 Tm (realpole / 1722423200) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 416 Tm (G) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 416 Tm (60.0) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 416 Tm (50.0) Tj ET
+0.83 G 42 411 m 567 411 l S
+BT /F1 9 Tf 1 0 0 1 42 396 Tm (newpi / 807018153) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 396 Tm (F) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 396 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 396 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 391 m 567 391 l S
+BT /F1 9 Tf 1 0 0 1 42 376 Tm (fixed_load / 1281722944) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 376 Tm (FR) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 376 Tm (60 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 376 Tm (50 [Hz]) Tj ET
+0.83 G 42 371 m 567 371 l S
+BT /F1 9 Tf 1 0 0 1 42 356 Tm (newpi / 1190532695) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 356 Tm (F) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 356 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 356 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 351 m 567 351 l S
+BT /F1 9 Tf 1 0 0 1 42 336 Tm (fixed_load / 1932426153) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 336 Tm (FR) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 336 Tm (60 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 336 Tm (50 [Hz]) Tj ET
+0.83 G 42 331 m 567 331 l S
+BT /F1 9 Tf 1 0 0 1 42 316 Tm (EPRI_PLL_22_2_1_1_1 / 227798898) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 316 Tm (w0) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 316 Tm (376.99) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 316 Tm (314.1592653589793) Tj ET
+0.83 G 42 311 m 567 311 l S
+BT /F1 9 Tf 1 0 0 1 42 296 Tm (Control_12_2_1_1_1 / 1039571591) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 296 Tm (w_base) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 296 Tm (376.99) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 296 Tm (314.1592653589793) Tj ET
+0.83 G 42 291 m 567 291 l S
+BT /F1 9 Tf 1 0 0 1 42 276 Tm (LLTX_SCALER_15_2 / 1303084974) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 276 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 276 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 276 Tm (50) Tj ET
+0.83 G 42 271 m 567 271 l S
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4548 >>
+stream
+BT /F2 20 Tf 1 0 0 1 42 746 Tm (Modification register) Tj ET
+BT /F1 11 Tf 1 0 0 1 42 714 Tm (Entries 19 to 35 of 35) Tj ET
+BT /F2 9 Tf 1 0 0 1 42 691 Tm (Component or definition / ID) Tj ET
+BT /F2 9 Tf 1 0 0 1 270 691 Tm (Field) Tj ET
+BT /F2 9 Tf 1 0 0 1 355 691 Tm (Original) Tj ET
+BT /F2 9 Tf 1 0 0 1 432 691 Tm (50 Hz project) Tj ET
+0.83 G 42 686 m 567 686 l S
+BT /F1 9 Tf 1 0 0 1 42 671 Tm (SimpleSF_15_2 / 1088004915) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 671 Tm (System_Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 671 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 671 Tm (50) Tj ET
+0.83 G 42 666 m 567 666 l S
+BT /F1 9 Tf 1 0 0 1 42 651 Tm (multimeter / 270090423) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 651 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 651 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 651 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 646 m 567 646 l S
+BT /F1 9 Tf 1 0 0 1 42 631 Tm (multimeter / 1344232861) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 631 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 631 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 631 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 626 m 567 626 l S
+BT /F1 9 Tf 1 0 0 1 42 611 Tm (newpi / 967901033) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 611 Tm (F) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 611 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 611 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 606 m 567 606 l S
+BT /F1 9 Tf 1 0 0 1 42 591 Tm (const / 574806662) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 591 Tm (Value) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 591 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 591 Tm (50) Tj ET
+0.83 G 42 586 m 567 586 l S
+BT /F1 9 Tf 1 0 0 1 42 571 Tm (SimpleSF_15_2 / 361427945) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 571 Tm (System_Freq_1) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 571 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 571 Tm (50) Tj ET
+0.83 G 42 566 m 567 566 l S
+BT /F1 9 Tf 1 0 0 1 42 551 Tm (xfmr-3p2w / 4657390) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 551 Tm (f) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 551 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 551 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 546 m 567 546 l S
+BT /F1 9 Tf 1 0 0 1 42 531 Tm (EPRI_PLL_22_2_1_1_1_1 / 2055434014) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 531 Tm (w0) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 531 Tm (376.99) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 531 Tm (314.1592653589793) Tj ET
+0.83 G 42 526 m 567 526 l S
+BT /F1 9 Tf 1 0 0 1 42 511 Tm (Control_12_2_1_1_1_1 / 2023531881) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 511 Tm (w_base) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 511 Tm (376.99) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 511 Tm (314.1592653589793) Tj ET
+0.83 G 42 506 m 567 506 l S
+BT /F1 9 Tf 1 0 0 1 42 491 Tm (LLTX_SCALER_15_2_1 / 528544422) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 491 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 491 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 491 Tm (50) Tj ET
+0.83 G 42 486 m 567 486 l S
+BT /F1 9 Tf 1 0 0 1 42 471 Tm (SimpleSF_15_2_1 / 1923618901) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 471 Tm (System_Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 471 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 471 Tm (50) Tj ET
+0.83 G 42 466 m 567 466 l S
+BT /F1 9 Tf 1 0 0 1 42 451 Tm (multimeter / 887628669) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 451 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 451 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 451 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 446 m 567 446 l S
+BT /F1 9 Tf 1 0 0 1 42 431 Tm (multimeter / 1655014887) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 431 Tm (Freq) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 431 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 431 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 426 m 567 426 l S
+BT /F1 9 Tf 1 0 0 1 42 411 Tm (newpi / 948106015) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 411 Tm (F) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 411 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 411 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 406 m 567 406 l S
+BT /F1 9 Tf 1 0 0 1 42 391 Tm (const / 30876268) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 391 Tm (Value) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 391 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 391 Tm (50) Tj ET
+0.83 G 42 386 m 567 386 l S
+BT /F1 9 Tf 1 0 0 1 42 371 Tm (SimpleSF_15_2_1 / 769088304) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 371 Tm (System_Freq_1) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 371 Tm (60) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 371 Tm (50) Tj ET
+0.83 G 42 366 m 567 366 l S
+BT /F1 9 Tf 1 0 0 1 42 351 Tm (xfmr-3p2w / 2014808387) Tj ET
+BT /F1 9 Tf 1 0 0 1 270 351 Tm (f) Tj ET
+BT /F1 9 Tf 1 0 0 1 355 351 Tm (60.0 [Hz]) Tj ET
+BT /F1 9 Tf 1 0 0 1 432 351 Tm (50.0 [Hz]) Tj ET
+0.83 G 42 346 m 567 346 l S
+BT /F2 15 Tf 1 0 0 1 42 331 Tm (Model fingerprints \(SHA-256\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 304 Tm (Original  b3daad21cf4a6fcaf69ee3670a72775802da4f4b0567dde8e59152120d85ad96) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 283 Tm (Converted  1d726fd98fbf56c4e22661434bf448e8e22e982ae1a48004604b71a732548294) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000003224 00000 n 
+0000003360 00000 n 
+0000008144 00000 n 
+0000008281 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+12882
+%%EOF
